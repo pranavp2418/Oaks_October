@@ -141,7 +141,7 @@
         "url": "{{baseUrl}}/api/workspace?op=config-preview",
         "body": {
           "mode": "raw",
-          "raw": "<workspace version=\"1\"><risk></workspace>",
+          "raw": "<workspace version=\"1\">",
           "options": {
             "raw": {
               "language": "xml"
