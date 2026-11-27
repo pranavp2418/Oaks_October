@@ -1,0 +1,206 @@
+{
+  "info": {
+    "name": "Bayline EHS | Implementation walkthrough",
+    "description": "Exercise the stateless JSON, XML, and SQL reporting APIs with synthetic sample data.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://bayline-ehs.vercel.app"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/workspace?op=health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.json().status).to.eql('ok'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Get fictional workspace records",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/workspace?op=seed"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.json().incidents.length).to.be.above(0); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Preview a high-risk incident",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/workspace?op=incident-preview",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"incident\": {\n    \"title\": \"Pallet shifted during staging\",\n    \"site\": \"Houston Plant\",\n    \"type\": \"Near miss\",\n    \"date\": \"{{today}}\",\n    \"severity\": 4,\n    \"likelihood\": 4,\n    \"details\": \"Synthetic near miss for API validation and action-routing walkthrough.\",\n    \"customValue\": \"WO-101\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { const body = pm.response.json(); pm.expect(body.incident.score).to.eql(16); pm.expect(body.action.source).to.eql(body.incident.id); });"
+            ]
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.variables.set('today', new Date().toISOString().slice(0, 10));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Validate an XML configuration",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/xml"
+          }
+        ],
+        "url": "{{baseUrl}}/api/workspace?op=config-preview",
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<workspace version=\"1\">\n  <routing site=\"Pasadena Warehouse\" owner=\"Morgan Reed\"/>\n  <risk threshold=\"10\" dueDays=\"5\"/>\n  <field key=\"workOrder\" label=\"Work order reference\" enabled=\"true\" required=\"true\"/>\n</workspace>\n",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.json().config.field.required).to.eql(true); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reject malformed XML",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/xml"
+          }
+        ],
+        "url": "{{baseUrl}}/api/workspace?op=config-preview",
+        "body": {
+          "mode": "raw",
+          "raw": "<workspace version=\"1\"><risk></workspace>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 422', function () { pm.response.to.have.status(422); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.json().issues[0].field).to.eql('xml'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Run a site report",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/workspace?op=site-report&site=Houston%20Plant"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.json().rows[0].site).to.eql('Houston Plant'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Download site report CSV",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/workspace?op=report-csv"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns HTTP 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Validates response payload', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('text/csv'); });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

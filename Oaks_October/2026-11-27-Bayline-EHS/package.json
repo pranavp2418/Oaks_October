@@ -1,0 +1,11 @@
+{
+  "name": "bayline-ehs",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "dev": "node local.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "saxes": "6.0.0" }
+}

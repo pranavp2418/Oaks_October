@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12372f">
+  <meta name="description" content="An interactive EHS implementation demo for incident intake, inspections, corrective actions, and site reporting.">
+  <title>Bayline EHS | Safety operations workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#overview" aria-label="Bayline EHS overview"><span class="brand-mark" aria-hidden="true">B</span><span>Bayline<small>EHS WORKSPACE</small></span></a>
+      <nav class="nav" aria-label="Workspace">
+        <span class="nav-caption">OPERATIONS</span>
+        <a href="#overview" data-page="overview"><span aria-hidden="true">▦</span> Overview</a>
+        <a href="#incidents" data-page="incidents"><span aria-hidden="true">◈</span> Incidents</a>
+        <a href="#inspections" data-page="inspections"><span aria-hidden="true">▤</span> Inspections</a>
+        <a href="#actions" data-page="actions"><span aria-hidden="true">✓</span> Corrective actions</a>
+        <a href="#reports" data-page="reports"><span aria-hidden="true">▥</span> Reports</a>
+        <span class="nav-caption nav-caption-later">ADMINISTRATION</span>
+        <a href="#implementation" data-page="implementation"><span aria-hidden="true">◇</span> Implementation</a>
+      </nav>
+      <div class="rail-bottom">
+        <span class="rail-dot" aria-hidden="true"></span>
+        <div><strong>Demo workspace</strong><small>Fictional data · Local changes</small></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="workspace-name"><span>WORKSPACE</span><strong>Bayline Manufacturing</strong></div>
+        <label class="role-control"><span>Demo role</span><select id="role"><option value="lead">Safety Lead</option><option value="reporter">Field Reporter</option></select></label>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>Bayline EHS</span><a href="https://impranavpatel.com">Pranav Patel · Portfolio</a></footer>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" type="button" id="dialog-close" aria-label="Close dialog">×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
