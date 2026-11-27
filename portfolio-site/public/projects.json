@@ -763,5 +763,33 @@
     "cover": "/assets/wirewake-cover.svg",
     "embed": true,
     "counted_daily_project": true
+  },
+  {
+    "title": "Bayline EHS",
+    "slug": "bayline-ehs",
+    "domain": "Environmental, health & safety",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "SQLite",
+      "XML",
+      "Postman"
+    ],
+    "description": "Configure and onboard a fictional manufacturer’s safety workspace for incident intake, inspections, corrective actions, and site reporting.",
+    "theme": "bayline",
+    "visual": "Incident → Review → Corrective action",
+    "details": "Set a required custom field, action owner, and risk threshold with XML. Submit a high-risk incident or fail an inspection item and trace the resulting corrective action. Run SQL reports, export a CSV for Excel, and verify JSON and XML requests through the downloadable Postman collection. Synthetic data with browser-local edits.",
+    "date": "2026-11-27",
+    "month": "2026-11",
+    "live": "https://bayline-ehs.vercel.app/",
+    "source": "https://github.com/pranavp2418/Oaks_October/tree/main/Oaks_October/2026-11-27-Bayline-EHS",
+    "cover": "/assets/bayline-ehs-cover.webp",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": true,
+    "city": {
+      "district": "industry",
+      "archetype": "factory"
+    }
   }
 ]

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace version="1">
+  <routing site="Pasadena Warehouse" owner="Morgan Reed"/>
+  <risk threshold="10" dueDays="5"/>
+  <field key="workOrder" label="Work order reference" enabled="true" required="true"/>
+</workspace>
