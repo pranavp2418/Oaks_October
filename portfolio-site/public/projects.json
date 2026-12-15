@@ -791,5 +791,33 @@
       "district": "industry",
       "archetype": "factory"
     }
+  },
+  {
+    "title": "Auric Relay",
+    "slug": "auric-relay",
+    "domain": "Arcade game design & operations",
+    "stack": [
+      "JavaScript",
+      "Canvas",
+      "Web Worker",
+      "Node.js"
+    ],
+    "description": "An original cabinet-inspired arcade puzzle with deterministic runs, a bonus vault, and a game-balance lab.",
+    "theme": "auric",
+    "visual": "Reels → Circuit → Vault",
+    "details": "Rotate five reels to route signals and unlock the bonus vault. Share a seed or export a verified replay. A paired simulation of 256 seeds per strategy compares scores, circuit completion, and vault unlock rates. Independent points-only prototype with original rules and artwork, created with AI-assisted development.",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "live": "https://auric-relay.vercel.app/",
+    "source": "https://github.com/pranavp2418/auric-relay",
+    "walkthrough": "https://github.com/pranavp2418/auric-relay/blob/main/docs/product-brief.md",
+    "cover": "/assets/auric-relay-cover.webp",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "creative",
+      "archetype": "gem"
+    }
   }
 ]
