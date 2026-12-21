@@ -1,5 +1,135 @@
 [
   {
+    "title": "MandateFlow",
+    "slug": "mandateflow-lab",
+    "domain": "Institutional client implementation",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Business analysis",
+      "Workflow automation"
+    ],
+    "description": "Coordinate fictional investment mandates through requirements, document readiness, configuration, and UAT approvals.",
+    "theme": "recon",
+    "visual": "Discovery → Controls → Launch",
+    "details": "Dependency-gated task state model; six workstreams; audit events, duplicate handling and launch locks; export a synthetic mandate package. Single-user browser-local state and stateless API; simulated KYC/AML checklist, not compliance verification.",
+    "live": "https://mandateflow-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/mandateflow-lab",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "exchange"
+    },
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "title": "ReportGuard",
+    "slug": "reportguard-lab",
+    "domain": "Investment reporting controls",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Data quality",
+      "Naive Bayes"
+    ],
+    "description": "Reconcile synthetic source and client report values, prioritize exceptions and gate report release.",
+    "theme": "recon",
+    "visual": "Source → Exceptions → Reviewed report",
+    "details": "Five seeded reporting blockers, validation tolerances, source traceability, duplicate handling, review notes, and a small trained naive Bayes routing classifier; issue and release exports. No external LLM, employer data or live controls.",
+    "live": "https://reportguard-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/reportguard-lab",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "vault"
+    },
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "title": "Portfolio Pulse",
+    "slug": "portfolio-pulse-lab",
+    "domain": "Portfolio performance reporting",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Financial analytics",
+      "Excel-compatible CSV"
+    ],
+    "description": "Compare compounded portfolio and benchmark returns, asset allocations and reporting coverage.",
+    "theme": "recon",
+    "visual": "Portfolio → Benchmark → Report",
+    "details": "Three fictional portfolios, indexed return series, excess percentage points, completeness and allocation gates, editable scenarios, monthly CSV and client report JSON. Not investment advice or a forecast.",
+    "live": "https://portfolio-pulse-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/portfolio-pulse-lab",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "exchange"
+    },
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "title": "FundScope",
+    "slug": "fundscope-lab",
+    "domain": "Investment product intelligence",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Product analytics",
+      "Competitive research"
+    ],
+    "description": "Compare twelve fictional investment products across asset class, vehicle, fees, AUM and net flow.",
+    "theme": "recon",
+    "visual": "Universe → Peer metrics → Brief",
+    "details": "Filterable product universe, same-asset peer medians, source-labeled product observations, analyst commentary and export. Descriptive synthetic analysis; no investment recommendations.",
+    "live": "https://fundscope-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/fundscope-lab",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "exchange"
+    },
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
+    "title": "SourceBrief",
+    "slug": "sourcebrief-lab",
+    "domain": "Evidence-grounded product research",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "NLP",
+      "Information retrieval"
+    ],
+    "description": "Retrieve exact synthetic product evidence, identify conflicting facts and build a source-supported brief.",
+    "theme": "recon",
+    "visual": "Question → Evidence → Review",
+    "details": "Inverse-document-frequency weighted lexical retrieval, exact sentence citations, conflict review, add-source workflow and evidence export. Extractive NLP rather than a generative LLM; no unsupported claims.",
+    "live": "https://sourcebrief-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/sourcebrief-lab",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "vault"
+    },
+    "date": "2026-12-21",
+    "month": "2026-12"
+  },
+  {
     "date": "2026-12-21",
     "month": "2026-12",
     "delivery_mode": "web_deployed",
