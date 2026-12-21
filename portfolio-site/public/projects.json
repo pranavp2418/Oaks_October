@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-21",
+    "month": "2026-12",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": true,
+    "city": {
+      "district": "commerce",
+      "archetype": "exchange"
+    },
+    "title": "Ternwell",
+    "slug": "ternwell",
+    "domain": "Consumer-brand financial modeling",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Financial modeling",
+      "Excel-compatible CSV"
+    ],
+    "description": "Model 13-week liquidity, payout delays, supplier commitments and downside scenarios for fictional consumer brands.",
+    "theme": "recon",
+    "visual": "Cash forecast → Liquidity decision",
+    "details": "Integer-cent cash and accrual P&L models, three scenarios, AP/AR schedules, spreadsheet-formula export and structured financial-claim evaluation. Synthetic data; deterministic validation; no real bank connection.",
+    "live": "https://ternwell-finance.vercel.app/",
+    "source": "https://github.com/pranavp2418/Oaks_October/tree/portfolio-finance-labs/Oaks_October/2026-12-21-Ternwell"
+  },
+  {
+    "date": "2026-12-21",
+    "month": "2026-12",
+    "delivery_mode": "web_deployed",
+    "classification": "resume",
+    "embed": true,
+    "city": {
+      "district": "commerce",
+      "archetype": "vault"
+    },
+    "title": "GroveClearing",
+    "slug": "groveclearing",
+    "domain": "Consumer-brand payment operations",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "AP / AR",
+      "Audit controls"
+    ],
+    "description": "Review invoice aging, match bank evidence, quarantine duplicate invoices and reserve payments without breaching liquidity floors.",
+    "theme": "recon",
+    "visual": "Invoice evidence → Controlled payment queue",
+    "details": "One-to-one reconciliation, ambiguous-match review, duplicate quarantine, payment capacity, replayable review journal and CSV/JSON export. Synthetic data; simulated reserves; no payment execution.",
+    "live": "https://groveclearing-ops.vercel.app/",
+    "source": "https://github.com/pranavp2418/Oaks_October/tree/portfolio-finance-labs/Oaks_October/2026-12-21-GroveClearing"
+  },
+  {
     "title": "PermitWeave",
     "slug": "permitweave",
     "domain": "Care operations",
