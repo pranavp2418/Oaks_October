@@ -1001,5 +1001,34 @@
       "district": "creative",
       "archetype": "gem"
     }
+  },
+  {
+    "title": "IRONWEAVE",
+    "slug": "ironweave",
+    "domain": "Warehouse robotics & industrial automation",
+    "stack": [
+      "JavaScript",
+      "WebGL",
+      "C++17",
+      "Python",
+      "CadQuery"
+    ],
+    "description": "An interactive warehouse robotics digital twin integrating autonomous mobile robot orchestration, intelligent dispatch, parametric mechanical CAD, real-time telemetry, fault recovery and safety commissioning.",
+    "theme": "clearspan",
+    "visual": "IRONWEAVE control room showing the 3D warehouse and robot telemetry",
+    "details": "Operate eight autonomous mobile robots across 24 inventory faces. Route around obstructions using congestion-aware A* search, inject faults, recover missions and inspect simulated safety interlocks. Explore a 26-part parametric CAD assembly, mechanical sizing and a C++17 differential-drive controller. In a reproducible 360-second simulation with identical demand (seed 42), adaptive dispatch completed 58 orders versus 35 for FIFO (+65.7%) and reduced average cycle time from 56 to 45 seconds, with zero simulated cell collisions in both modes. Adaptive dispatch used more simulated energy. Independent educational prototype using heuristic optimization, not a physical deployment, production benchmark or safety-certified system.",
+    "live": "https://ironweave-robotics-twin.vercel.app/",
+    "source": "https://github.com/pranavp2418/ironweave-robotics-twin",
+    "walkthrough": "https://github.com/pranavp2418/ironweave-robotics-twin/blob/main/docs/engineering.md",
+    "cover": "/assets/ironweave-cover.png",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "industry",
+      "archetype": "factory"
+    },
+    "date": "2026-12-29",
+    "month": "2026-12"
   }
 ]
