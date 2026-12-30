@@ -1086,5 +1086,33 @@
     },
     "date": "2026-12-29",
     "month": "2026-12"
+  },
+  {
+    "title": "FleetSync",
+    "slug": "fleetsync-delivery-lab",
+    "domain": "Mobility operations & digital solution delivery",
+    "stack": [
+      "Business Analysis",
+      "JavaScript",
+      "SQL",
+      "UAT",
+      "Process Mapping"
+    ],
+    "description": "An end-to-end synthetic car-share digital onboarding, pickup and inspection workflow with traceable requirements, validation and operational release readiness.",
+    "theme": "dockproof",
+    "visual": "Reservation → Identity → Inspection → Readiness → Handover",
+    "details": "12 fictional bookings at three stations, seven controlled lifecycle stages, 18 Agile user stories, 32 requirements-linked UAT scenarios, eight reproducible SQLite integrity findings, 18 passing automated model tests, defect triage, process maps, training and rollout artifacts. Independent simulation; no live fleet connection or production acceptance implied.",
+    "live": "https://fleetsync-delivery-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/fleetsync-delivery-lab",
+    "walkthrough": "https://fleetsync-delivery-lab.vercel.app/#workflow",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "industry",
+      "archetype": "factory"
+    },
+    "date": "2026-12-29",
+    "month": "2026-12"
   }
 ]
