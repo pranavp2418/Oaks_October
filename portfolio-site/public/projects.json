@@ -1058,5 +1058,33 @@
     },
     "date": "2026-12-29",
     "month": "2026-12"
+  },
+  {
+    "title": "RadFlow",
+    "slug": "radflow-imaging-lab",
+    "domain": "Enterprise imaging & clinical application support",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "HL7",
+      "DICOM",
+      "QA regression"
+    ],
+    "description": "A synthetic surgical-imaging operations lab tracing EHR orders through HL7, RIS worklists, acquisition, PACS archival and result acknowledgment.",
+    "theme": "carethread",
+    "visual": "EHR → HL7 → RIS → Modality → PACS → Results",
+    "details": "72 synthetic orders, 18 seeded incidents across six failure classes, HL7 ORM/ORU and ACK inspection, DICOM metadata and downloadable geometric phantom, evidence-based incident triage with optional server-side LLM adapter, human review, configuration upgrade/rollback, ten QA checks, 19 passing automated tests, and SOP/audit exports. Educational simulation only, not an Epic integration, production PACS, clinical decision support, or HIPAA-certified system.",
+    "live": "https://radflow-imaging-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/Oaks_October/tree/portfolio-finance-labs/RadFlow",
+    "walkthrough": "https://radflow-imaging-lab.vercel.app/",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "care",
+      "archetype": "care"
+    },
+    "date": "2026-12-29",
+    "month": "2026-12"
   }
 ]
