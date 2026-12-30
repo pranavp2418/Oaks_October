@@ -1030,5 +1030,33 @@
     },
     "date": "2026-12-29",
     "month": "2026-12"
+  },
+  {
+    "title": "ClearLedger",
+    "slug": "clearledger-rcm-lab",
+    "domain": "Healthcare revenue cycle & clinical application support",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Workflow configuration",
+      "Regression testing"
+    ],
+    "description": "An interactive synthetic revenue-cycle case study covering registration, claim validation, denial correction, remittance, reconciliation and analyst incident support.",
+    "theme": "carethread",
+    "visual": "Patient registration → Claims → Remittance → Reconciliation",
+    "details": "18 fictional patient accounts, nine explicit workflow states, configurable claim scrub rules, simulated payer responses, integer-cent accounting and payment guards, tier-2 incident scenarios with resolution documentation, audit history, CSV export and six passing automated workflow tests. Browser-local training simulation designed to explore general revenue cycle concepts; not Epic software, a production healthcare deployment, or Epic certification.",
+    "live": "https://clearledger-rcm-lab.vercel.app/",
+    "source": "https://github.com/pranavp2418/clearledger-rcm-lab",
+    "walkthrough": "https://clearledger-rcm-lab.vercel.app/#case",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "care",
+      "archetype": "care"
+    },
+    "date": "2026-12-29",
+    "month": "2026-12"
   }
 ]
