@@ -1143,5 +1143,35 @@
     },
     "date": "2026-12-30",
     "month": "2026-12"
+  },
+  {
+    "title": "Northstar Investment Ledger",
+    "slug": "northstar-investment-ledger",
+    "domain": "Institutional investment accounting & NAV reconciliation",
+    "stack": [
+      "Python",
+      "PostgreSQL",
+      "SQL",
+      "Microsoft Dynamics 365 F&O concepts",
+      "Power BI DAX",
+      "Financial Accounting",
+      "JavaScript"
+    ],
+    "description": "A synthetic multi-asset investment sub-ledger with daily NAV valuation, trade-lot cost accounting, corporate actions, three-way reconciliation and balanced general-journal exports.",
+    "theme": "recon",
+    "visual": "Trade lifecycle → Cost basis → Daily NAV → Custodian reconciliation → General ledger",
+    "details": "78 synthetic trades across five instruments and 30 valuation dates; FIFO, LIFO and weighted-average cost accounting; accrued interest, dividend accrual/payment and stock splits; 79 three-way records, 17 resolved-as-break flags, 667 balanced FIFO journal lines and nine passing automated tests. Includes PostgreSQL DDL, Power BI DAX/report authoring handoff and D365 Finance general-journal mapping; no live Microsoft tenant or native PBIX is connected.",
+    "live": "https://northstar-investment-ledger.vercel.app/",
+    "source": "https://github.com/pranavp2418/northstar-investment-ledger",
+    "walkthrough": "https://northstar-investment-ledger.vercel.app/",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "vault"
+    },
+    "date": "2026-12-30",
+    "month": "2026-12"
   }
 ]
