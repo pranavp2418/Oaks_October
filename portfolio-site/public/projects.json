@@ -1114,5 +1114,34 @@
     },
     "date": "2026-12-29",
     "month": "2026-12"
+  },
+  {
+    "title": "Meridian ERP & BI",
+    "slug": "meridian-erp-bi",
+    "domain": "Enterprise ERP implementation & financial intelligence",
+    "stack": [
+      "Microsoft Dynamics 365 F&O concepts",
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "JavaScript",
+      "ERP Configuration"
+    ],
+    "description": "An enterprise supply chain and financial analytics workbench featuring configurable procure-to-pay and order-to-cash workflows, double-entry posting, ETL, and a Power BI semantic-model handoff.",
+    "theme": "dockproof",
+    "visual": "ERP configuration → Transaction workflow → General ledger → ETL → Financial intelligence",
+    "details": "360 synthetic order documents, 2,086 balanced journal lines, three legal entities, eight dimensional tables, six passing automated tests, configurable approval hierarchies and invoice tolerances, inventory reservation, journal reconciliation, role-scoped reporting preview and DAX / Power Query / RLS authoring assets. Independent D365 F&O-aligned simulation; no live licensed Microsoft or Azure environment is connected.",
+    "live": "https://meridian-erp-bi.vercel.app/",
+    "source": "https://github.com/pranavp2418/meridian-erp-bi",
+    "walkthrough": "https://meridian-erp-bi.vercel.app/",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "industry",
+      "archetype": "factory"
+    },
+    "date": "2026-12-30",
+    "month": "2026-12"
   }
 ]
