@@ -1173,5 +1173,34 @@
     },
     "date": "2026-12-30",
     "month": "2026-12"
+  },
+  {
+    "title": "DTC CashFlow Sentinel",
+    "slug": "dtc-cashflow-sentinel",
+    "domain": "DTC financial operations & treasury automation",
+    "stack": [
+      "Python",
+      "Financial modeling",
+      "Cash flow forecasting",
+      "Agentic workflows",
+      "JavaScript",
+      "Claude API adapter",
+      "Google Sheets API adapter"
+    ],
+    "description": "A 13-week DTC cash forecast, AP invoice triage and simulated treasury sweep optimizer with a 14-day liquidity guardrail.",
+    "theme": "recon",
+    "visual": "Cash inputs → AP triage → Liquidity forecast → Treasury proposal → Human review",
+    "details": "91-day forecast with four working-capital scenarios; modeled Shopify payouts, supplier terms, wholesale receivables and operating burn. Base case identifies a hypothetical $35,000 sweep and $2,220 in payment discounts; an inventory crunch blocks the sweep at an $11,975 reserve shortfall. 18 executable policy checks, duplicate-invoice quarantine, evidence trail, CSV model export and optional read-only Sheets and Claude evidence adapters. Synthetic data, no external credentials in the public demo and no actual payments.",
+    "live": "https://dtc-cashflow-sentinel.vercel.app/",
+    "source": "https://github.com/pranavp2418/dtc-cashflow-sentinel",
+    "delivery_mode": "web_deployed",
+    "classification": "new",
+    "embed": false,
+    "city": {
+      "district": "commerce",
+      "archetype": "vault"
+    },
+    "date": "2026-12-31",
+    "month": "2026-12"
   }
 ]
